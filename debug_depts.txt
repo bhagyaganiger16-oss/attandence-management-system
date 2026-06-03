@@ -1,0 +1,7 @@
+DEPARTMENTS IN DATABASE:
+- ID: 1 | Name: Computer Science Engineering
+- ID: 2 | Name: Electronics & Communication
+- ID: 3 | Name: Mechanical Engineering
+- ID: 4 | Name: Civil Engineering
+- ID: 5 | Name: Information Technology
+- ID: 6 | Name: AI

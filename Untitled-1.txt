@@ -1,0 +1,46 @@
+# 
+
+
+## 📧 AttendX — Email SMTP Diagnostic
+
+### 1. PHP Extension & Config Checks
+- ✅ openssl
+- ✅ fsockopen
+- ✅ stream_socket_client
+✅ allow_url_fopen = On
+
+### 2. Connectivity to smtp.gmail.com:465 (SSL)
+✅ Connected! Server said: 220 smtp.gmail.com ESMTP d9443c01a7336-2ae3c4d69a2sm147317305ad.48 - gsmtp
+
+```
+220 smtp.gmail.com ESMTP d9443c01a7336-2ae3c4d69a2sm147317305ad.48 - gsmtp
+```
+
+
+### 3. Connectivity to smtp.gmail.com:587 (STARTTLS)
+✅ Connected! Server said: 220 smtp.gmail.com ESMTP 98e67ed59e1d1-359a8d65b31sm1971954a91.0 - gsmtp
+
+```
+220 smtp.gmail.com ESMTP 98e67ed59e1d1-359a8d65b31sm1971954a91.0 - gsmtp
+```
+
+
+### 4. Attempting to Send a Real Test Email via Gmail SMTP
+Authentication failed — check App Password
+
+```
+GREET: 220 smtp.gmail.com ESMTP d9443c01a7336-2ae4b782c53sm119317515ad.41 - gsmtp EHLO: 250-smtp.gmail.com at your service, [2409:40f2:3046:eda4:e48a:3755:d103:2a5d] EHLO+: 250-SIZE 35882577 EHLO+: 250-8BITMIME EHLO+: 250-AUTH LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH EHLO+: 250-ENHANCEDSTATUSCODES EHLO+: 250-PIPELINING EHLO+: 250-CHUNKING EHLO+: 250 SMTPUTF8 AUTH: 334 VXNlcm5hbWU6 USER: 334 UGFzc3dvcmQ6 PASS: 535-5.7.8 Username and Password not accepted. For more information, go to
+```
+
+
+#### ⚠️ Possible Fixes:
+- Make sure 2-Step Verification is ON for your Google account
+- Regenerate the App Password at [myaccount.google.com/apppasswords](https://myaccount.google.com/apppasswords)
+- App Password must be a fresh 16-char code (no spaces matter but include them as-is)
+- Make sure you are NOT using your regular Gmail password
+[myaccount.google.com/apppasswords](https://myaccount.google.com/apppasswords)
+⚠️ Remember to DELETE test_email.php after testing!
+
+```
+test_email.php
+```
